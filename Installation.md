@@ -49,3 +49,4 @@ $ make install
 
 
 ## Running
+You need to set Geant4 environment variables to set the paths for data tables, to run applications. 

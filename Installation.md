@@ -1,5 +1,5 @@
-# Dependencies
+## Dependencies
 
-# Install instructions
+## Install instructions
 
-# Running
+## Running

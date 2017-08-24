@@ -50,3 +50,17 @@ $ make install
 
 ## Running
 You need to set Geant4 environment variables to set the paths for data tables, to run applications. 
+
+~~~~
+$ env | grep G4
+G4NEUTRONHPDATA=/opt/geant4/data/10.3.2/G4NDL4.5
+G4LEDATA=/opt/geant4/data/10.3.2/G4EMLOW6.50
+G4LEVELGAMMADATA=/opt/geant4/data/10.3.2/PhotonEvaporation4.3.2
+G4RADIOACTIVEDATA=/opt/geant4/data/10.3.2/RadioactiveDecay5.1.1
+G4NEUTRONXSDATA=/opt/geant4/data/10.3.2/G4NEUTRONXS1.4
+G4PIIDATA=/opt/geant4/data/10.3.2/G4PII1.3
+G4REALSURFACEDATA=/opt/geant4/data/10.3.2/RealSurface1.0
+G4SAIDXSDATA=/opt/geant4/data/10.3.2/G4SAIDDATA1.1
+G4ABLADATA=/opt/geant4/data/10.3.2/G4ABLA3.0
+G4ENSDFSTATEDATA=/opt/geant4/data/10.3.2/G4ENSDFSTATE2.1
+~~~~

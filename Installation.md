@@ -6,7 +6,7 @@
 
 
 ## Install instructions
-There is a configure script wrapping CMakeLists.txt. It can take several options to configure applications.
+There is a `configure` script wrapping `CMakeLists.txt`. It can take several options to configure applications.
 ~~~~
 $ ./configure --help
 
@@ -34,5 +34,18 @@ cd build
 make
 make install
 ~~~~
+
+1. Run `configure` script with proper options, that makes a build directory to compile applications.
+2. Move to `build` directory, then do `make` and `make install`.
+~~~~
+$ ./configure
+...
+$ cd build
+$ make
+...
+$ make install
+...
+~~~~
+
 
 ## Running

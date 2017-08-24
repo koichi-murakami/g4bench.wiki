@@ -6,5 +6,33 @@
 
 
 ## Install instructions
+There is a configure script wrapping CMakeLists.txt. It can take several options to configure applications.
+~~~~
+$ ./configure --help
+
+`configure' cmake configure script for G4Bench apps.
+
+Usage: configure [OPTION]... [VAR=VALUE]...
+
+Options:
+  -h, --help                display this help and exit
+
+Installation directories:
+  --prefix=PREFIX           installation prefix [config.cmake]
+
+Fine tuning of the library build:
+  --with-geant4-dir=DIR     Geant4 installed dir [config.cmake]
+
+Enable/disable options: prefix with either --enable- or --disable-
+  vis      OpenGL support [enable]
+  opt      optimization (O3) [enable]
+  debug    debug mode [disable]
+  dev      development mode [config.cmake/disable]
+
+After configuration is done,
+cd build
+make
+make install
+~~~~
 
 ## Running

@@ -6,7 +6,7 @@
 
 
 ## Install instructions
-There is a `configure` script wrapping `CMakeLists.txt`. It can take several options to configure applications.
+There is a `configure` script wrapping `CMakeLists.txt`. It can take several options to set building parameters.
 ~~~~
 $ ./configure --help
 

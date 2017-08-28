@@ -35,7 +35,7 @@ make
 make install
 ~~~~
 
-1. Run `configure` script with proper options, that makes a build directory to compile applications.
+1. Run `configure` script with proper options, that creates a `build` directory to compile applications.
 2. Move to `build` directory, then do `make` and `make install`.
 ~~~~
 $ ./configure
@@ -49,7 +49,7 @@ $ make install
 
 
 ## Running
-You need to set Geant4 environment variables to set the paths for data tables, to run applications. 
+You need to set Geant4 environment variables to specify the paths for data tables, to run applications. 
 
 ~~~~
 $ env | grep G4
